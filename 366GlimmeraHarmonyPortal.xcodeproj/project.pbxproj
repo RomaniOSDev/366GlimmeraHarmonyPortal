@@ -29,6 +29,10 @@
 		D07025AD4EEE24D42E402569 /* VeyraCaptionEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C3529D2B636E5A6274C8859 /* VeyraCaptionEditor.swift */; };
 		E7A11ACE0000000000000A02 /* VeyraPlaceLeaf.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7A11ACE0000000000000A01 /* VeyraPlaceLeaf.swift */; };
 		E7A11ACE0000000000000B02 /* VeyraTripReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7A11ACE0000000000000B01 /* VeyraTripReading.swift */; };
+		E7A11ACE0000000000000C02 /* SetupResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7A11ACE0000000000000C01 /* SetupResolver.swift */; };
+		E7A11ACE0000000000000D02 /* RemoteEntryProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7A11ACE0000000000000D01 /* RemoteEntryProbe.swift */; };
+		E7A11ACE0000000000000E02 /* LaunchSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7A11ACE0000000000000E01 /* LaunchSessionStore.swift */; };
+		E7A11ACE0000000000000F02 /* WebDocumentSurfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7A11ACE0000000000000F01 /* WebDocumentSurfaceView.swift */; };
 		EF17EF7927A5716D0B44FA76 /* VeyraWelcomeReel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335EB07DF0D4803E77E52DD7 /* VeyraWelcomeReel.swift */; };
 /* End PBXBuildFile section */
 
@@ -59,6 +63,10 @@
 		D918D02034FA648308574430 /* Pods-366GlimmeraHarmonyPortal.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-366GlimmeraHarmonyPortal.debug.xcconfig"; path = "Target Support Files/Pods-366GlimmeraHarmonyPortal/Pods-366GlimmeraHarmonyPortal.debug.xcconfig"; sourceTree = "<group>"; };
 		E7A11ACE0000000000000A01 /* VeyraPlaceLeaf.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VeyraPlaceLeaf.swift; sourceTree = "<group>"; };
 		E7A11ACE0000000000000B01 /* VeyraTripReading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VeyraTripReading.swift; sourceTree = "<group>"; };
+		E7A11ACE0000000000000C01 /* SetupResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupResolver.swift; sourceTree = "<group>"; };
+		E7A11ACE0000000000000D01 /* RemoteEntryProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryProbe.swift; sourceTree = "<group>"; };
+		E7A11ACE0000000000000E01 /* LaunchSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchSessionStore.swift; sourceTree = "<group>"; };
+		E7A11ACE0000000000000F01 /* WebDocumentSurfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebDocumentSurfaceView.swift; sourceTree = "<group>"; };
 		F8F8A6AEA549DCE8DED4D689 /* VeyraMosaicCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VeyraMosaicCanvas.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -198,6 +206,7 @@
 				86B29C30FD605DA90B65814A /* Persistence */,
 				711FE934F91FB01A151E89DC /* Presentation */,
 				1551245B00106D49FEED8C1C /* Resources */,
+				E7A11ACE0000000000000C00 /* setup */,
 			);
 			path = 366GlimmeraHarmonyPortal;
 			sourceTree = "<group>";
@@ -240,6 +249,17 @@
 				68F10C7DAAD037E76F0123C2 /* Pods-366GlimmeraHarmonyPortal.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		E7A11ACE0000000000000C00 /* setup */ = {
+			isa = PBXGroup;
+			children = (
+				E7A11ACE0000000000000C01 /* SetupResolver.swift */,
+				E7A11ACE0000000000000D01 /* RemoteEntryProbe.swift */,
+				E7A11ACE0000000000000E01 /* LaunchSessionStore.swift */,
+				E7A11ACE0000000000000F01 /* WebDocumentSurfaceView.swift */,
+			);
+			path = setup;
 			sourceTree = "<group>";
 		};
 		F3BD50ACB0182B3E3165A87B /* Base.lproj */ = {
@@ -366,6 +386,10 @@
 				7B43255EEA2C585859FCF2BF /* VeyraPreferenceCanvas.swift in Sources */,
 				A748286893AE50F40D660DD8 /* ContentView.swift in Sources */,
 				4E3610D31A20F20AE8E00DA1 /* VeyraLinkLedger.swift in Sources */,
+				E7A11ACE0000000000000C02 /* SetupResolver.swift in Sources */,
+				E7A11ACE0000000000000D02 /* RemoteEntryProbe.swift in Sources */,
+				E7A11ACE0000000000000E02 /* LaunchSessionStore.swift in Sources */,
+				E7A11ACE0000000000000F02 /* WebDocumentSurfaceView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -441,7 +465,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.mic.gl1mm3r5h8rm9nyp2st3l;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -476,7 +500,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.mic.gl1mm3r5h8rm9nyp2st3l;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
